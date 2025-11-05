@@ -33,8 +33,8 @@ const Header = () => {
   return (
     <>
       <nav className="py-4 flex justify-between items-center">
-        <Link>
-          <img src={logo} className="h-20" />
+        <Link to="/">
+          <img src={logo} className="h-20" alt="Hirrd Logo" />
         </Link>
 
         <div className="flex gap-4">
